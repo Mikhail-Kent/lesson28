@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "testId": 1,
+    "type": "single",
+    "text": "Какой язык используется для веб-страниц?",
+    "options": ["Python", "HTML", "C++", "Go"],
+    "required": true,
+    "shuffle": true
+  },
+  {
+    "id": 2,
+    "testId": 1,
+    "type": "multiple",
+    "text": "Выберите фреймворки JavaScript:",
+    "options": ["React", "Laravel", "Vue", "Django"],
+    "required": true,
+    "shuffle": true
+  },
+  {
+    "id": 3,
+    "testId": 1,
+    "type": "text",
+    "text": "Кратко опишите, что такое компонент в React.",
+    "required": false
+  }
+]
